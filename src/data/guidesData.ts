@@ -26,7 +26,7 @@ export const practicalGuides: PracticalGuide[] = [
     officialAdviceAr: 'تحدث مع صاحب العمل أو نقابتك العمالية قبل 6 أشهر من انتهاء إقامتك لمراجعة عقدك ومطابقته لأحدث شروط مصلحة الهجرة.',
     officialAdviceSv: 'Stäm av din lönenivå med din arbetsgivare och fackförening i god tid före ansökan.',
     authorityId: 'migrationsverket',
-    officialUrl: 'https://www.migrationsverket.se/Privatpersoner/Arbeta-i-Sverige/Krav-for-arbetstillstand.html'
+    officialUrl: 'https://www.migrationsverket.se/du-vill-ansoka/arbeta.html'
   },
   {
     id: 'guide-citizenship-proposals',
@@ -80,7 +80,7 @@ export const practicalGuides: PracticalGuide[] = [
     officialAdviceAr: 'قم بتفعيل البريد الرقمي الحكومي (مثل Kivra أو Min Myndighetspost) مجاناً حتى تصلك رسائل الدوائر الرسمية فوراً أينما كنت.',
     officialAdviceSv: 'Skaffa digital brevlåda (t.ex. Kivra) för att aldrig missa viktig myndighetspost.',
     authorityId: 'skatteverket',
-    officialUrl: 'https://www.skatteverket.se/privat/folkbokforing/flyttaochandradress.html'
+    officialUrl: 'https://www.skatteverket.se/privat/folkbokforing/flyttanmalan.4.76a43be412206334b89800018531.html'
   },
   {
     id: 'guide-bostadsbidrag',
@@ -134,7 +134,7 @@ export const practicalGuides: PracticalGuide[] = [
     officialAdviceAr: 'احفظ رقم 1177 في هاتفك للاستشارات الصحية غير الطارئة، واتصل على 112 فقط في حالات الخطر المباشر على الحياة.',
     officialAdviceSv: 'Ring 1177 för medicinsk rådgivning dygnet runt, och 112 vid livshotande tillstånd.',
     authorityId: '1177',
-    officialUrl: 'https://www.1177.se/sa-fungerar-varden/lagar-och-rattigheter/tolkning-till-ditt-sprak/'
+    officialUrl: 'https://www.1177.se/sa-fungerar-varden/vard-om-du-kommer-fran-ett-annat-land/tolkning-till-mitt-sprak/'
   },
   {
     id: 'guide-travel-schengen',
@@ -161,6 +161,6 @@ export const practicalGuides: PracticalGuide[] = [
     officialAdviceAr: 'تحقق من تاريخ انتهاء بطاقة إقامتك وجواز سفرك قبل 6 أشهر من حجز أي تذكرة طيران خارج السويد.',
     officialAdviceSv: 'Kontrollera giltighetstiden på UT-kort och pass minst sex månader innan du bokar utlandsresor.',
     authorityId: 'daily_life',
-    officialUrl: 'https://www.migrationsverket.se/Privatpersoner/Resa-med-uppehallstillstand.html'
+    officialUrl: 'https://www.migrationsverket.se/du-har-tillstand-i-sverige/permanent-uppehallstillstand/du-ska-resa-utomlands.html'
   }
 ];
